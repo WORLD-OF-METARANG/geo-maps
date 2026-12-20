@@ -1,15 +1,18 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | f70752435611 -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / geo-maps" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/geo-maps" />
   <meta itemprop="programmingLanguage" content="GeoJSON (176 files, 6.21 MB, 9,386 MultiPolygon features), QGIS 3.26.0 QMD XML Metadata (176 files)" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
+</div>
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/geo-maps/blob/main/docs/i18n/README.ja.md)
-> **Governance Role (`3d-spatial-unity` · `REPO-027`):** Official 100% offline-sovereign open-source geospatial polygon archive for **World of MetaRang** (`356` tracked files: `176` `.geojson` feature collections totaling `6.21 MB` and `9,386` `MultiPolygon` parcel geometries paired 1:1 with `176` QGIS `3.26.0-Buenos Aires` `.qmd` XML sidecars). Covers **Ariana Island** (`ar-`) land-use zones (`Airport`, `Park`, `Tejari`) and `111` individual multi-story 3D tower floors (`ArianaTower F1..F40`, `OneTower F0..F51`, `ZeroTower F1..F12`, `MiddleTower F1..F7`) with a uniform 10-field VOD parcel schema. Forensic audit uncovered two HIGH data-hygiene blockers: `174/176` files use projected `EPSG:32640` (UTM 40N meters) violating RFC 7946 WGS84, and `124` legacy root files are byte-identical SHA-256 duplicates of `Earh/AryanaIsland/`.
+
+> **Architectural Role (`3d-spatial-unity` · `REPO-027`):** Metaverse Rang Geographical Maps is the official open-source repository by the WORLD-OF-METARANG organization, dedicated to publishing, organizing, and managing the geographical and parcel-level maps of liberated regi...
 <!-- METARANG-7LANG-HEADER-END -->
 
 # `WORLD-OF-METARANG / geo-maps` (Offline-Sovereign Geospatial Polygons & 3D Tower Floor GeoJSON Archive)
@@ -210,5 +213,3 @@ Every engineering, GIS dataset, or documentation change across the 40-repository
 - **Vault 3 (`repo-topology`):** `topology/agents-guides/geo-maps.GEMINI.md` (mirrored to root `GEMINI.md`)
 - **Vault 4 (`executive-specs`):** `architecture/dossiers/3d-spatial-unity/geo-maps-charter.md`
 - **Vault 5 (`metarang-media`):** `geo-dossiers/geo-maps.md` (`Schema.org/SoftwareSourceCode`)
-
-</div>
